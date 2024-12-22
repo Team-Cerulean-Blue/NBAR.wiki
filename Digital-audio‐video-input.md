@@ -1,0 +1,1 @@
+Digital audio-video input is a node that lets you insert digital video and audio data into the node network to be passed on to other nodes. It has 2 output connectors - the upper one is digital video, the lower one is digital audio. This node is a generator node. It also has separate variants for audio and video.
